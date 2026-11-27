@@ -74,6 +74,16 @@ How I review a production system: my checklist (Quick, Standard, Deep), a real E
 
 ---
 
+### 🏠 Home: family app in production
+
+[Repository](https://github.com/Weretik/home-app)
+
+A family app that replaced a set of Google Sheets and Telegram bots: household budget with a savings jar, a shared shopping list, to-dos, a gift wishlist and a Telegram digest bot. A **.NET 10 modular monolith** (5 modules, outbox, idempotent writes) with a **React 19** front end on a typed OpenAPI client. CI/CD on GitHub Actions with OIDC sign-in to **Azure**, hosted for $0. 848 automated tests and architecture rules run in CI. Next: an MCP server to manage the home from Claude.
+
+`.NET 10` `ASP.NET Core` `PostgreSQL` `React` `TypeScript` `Azure` `GitHub Actions` `MCP`
+
+---
+
 ### 🧪 QA projects
  
 - [Brevi Website Testing](https://github.com/users/Weretik/projects/6): functionality, usability and API testing of [brevi.com.ua](https://brevi.com.ua/)
