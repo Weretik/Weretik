@@ -34,8 +34,8 @@ accounting and a website.
 
 - Modular monolith on .NET 10: **12 modules**, ~430 endpoints
 - Prices calculated from materials and production rules: managers freed up **30+ hours a week**
-- **AI in daily work:** reads supplier PDF invoices, finds **10 new leads a day** for managers to call, and an AI agent
-  works in the admin panel through a CLI with the same rights as a person and an action log
+- **AI in daily work:** finds **10 new leads a day** for managers to call, and an AI agent works in the admin panel
+  through a CLI with the same rights as a person and an action log
 - React + MUI + Redux Toolkit admin panel, Next.js website, Google Cloud
 
 `C#` `ASP.NET Core` `EF Core` `PostgreSQL` `React` `Next.js` `OpenAI API` `Google Cloud`
