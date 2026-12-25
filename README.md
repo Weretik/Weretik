@@ -32,11 +32,12 @@ distribution, so I start with the business process, not with the code.
 The company ran on scattered Google Sheets. I replaced them with one system: CRM, production, warehouse, purchasing,
 accounting and a website.
 
-- Modular monolith on .NET 10: **12 modules**, ~430 endpoints
-- Prices calculated from materials and production rules: managers freed up **30+ hours a week**
+- Commercial offer, invoice and workshop order: **5–10 minutes instead of 4 hours**, managers freed up **30+ hours a week**
+- Orders grew **~20%** with the same team of 2 managers
+- Monthly full-cycle sales report: **15 minutes instead of over a month** of manual work
 - **AI in daily work:** finds **10 new leads a day** for managers to call, and an AI agent works in the admin panel
   through a CLI with the same rights as a person and an action log
-- React + MUI + Redux Toolkit admin panel, Next.js website, Google Cloud
+- I gather requirements with the owner and managers, propose solutions and report on results
 
 `C#` `ASP.NET Core` `EF Core` `PostgreSQL` `React` `Next.js` `OpenAI API` `Google Cloud`
 
@@ -48,10 +49,10 @@ accounting and a website.
 
 Replaced the company's legacy desktop software. Used every day by the owner, 3 top managers and 5–7 managers.
 
-- Modular monolith on .NET 10: **6 modules**, ~180 endpoints
-- Data exchange with the accounting system through a **Transactional Outbox**: retries, idempotent handlers
+- Orders processed **~25% faster**, each manager saves **about an hour a day**
 - Mobile app for managers to place orders in the field, at the client's site
-- Next.js online store (PageSpeed 100), React + MUI admin panel, Google Cloud and Cloudflare
+- Products, prices and sales exchanged with the accounting system automatically
+- I gather requirements with the owner, top managers and managers, and agree the data exchange with the accounting system developer
 
 `C#` `ASP.NET Core` `EF Core` `PostgreSQL` `React` `Next.js` `React Native` `Google Cloud`
 
