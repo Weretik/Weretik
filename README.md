@@ -129,7 +129,7 @@ Kharkiv, Ukraine · Remote, hybrid or office
 [![Case studies](https://img.shields.io/badge/Case_studies-tsiupin.dev-0B1E3A?style=flat)](https://tsiupin.dev/en/cases)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Vitaliy%20Tsiupin-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitaliythupin/)
 [![Telegram](https://img.shields.io/badge/Telegram-@Vitaliy_DOTNET-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/Vitaliy_DOTNET)
-[![Email](https://img.shields.io/badge/Email-vitaliy@tsiupin.dev-555555?style=flat&logo=maildotru&logoColor=white)](mailto:vitaliy@tsiupin.dev)
+[![Email](https://img.shields.io/badge/Email-vitaliy@tsiupin.dev-555555?style=flat)](mailto:vitaliy@tsiupin.dev)
 
 ---
 
