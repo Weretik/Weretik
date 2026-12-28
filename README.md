@@ -6,7 +6,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 
-About 3 years in software development, almost 2 of them on .NET. I work in a team with owners, managers and related
+About 3 years in software development, 2 of them on .NET. I work in a team with owners, managers and related
 specialists on business systems that two companies use every day: from requirements to launch and support. I use AI
 tools in daily work.
 
