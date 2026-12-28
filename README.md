@@ -1,4 +1,4 @@
-# 👨‍💻 Full-Stack .NET Developer · AI Integration
+# 👨‍💻 .NET Full-Stack Developer · AI Integration
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat&logo=dotnet&logoColor=white)
@@ -11,10 +11,11 @@
 
 I build business systems on **.NET** and bring **AI** into companies' daily work.
 
-Since February 2025 I have built two systems from scratch on my own, and two companies run on them every day. I own
-them end to end: I gather requirements with owners and managers, propose solutions with options and timelines, design
-the architecture, build the backend and frontend, launch and support. Before development I spent years in sales and
-distribution, so I start with the business process, not with the code.
+About **3 years in software development**, almost 2 of them on .NET (since February 2025). I built two systems from
+scratch on my own, and two companies run on them every day. I own them end to end: I gather requirements with owners
+and managers, propose solutions with options and timelines, design the architecture, build the backend and frontend,
+launch and support. I came to development from sales and integrations, so I start with the business process, not
+with the code.
 
 - ⏱️ Commercial offer, invoice, workshop order: **4 hours → 5–10 minutes**
 - 📈 Orders grew **~20%** with the same team of 2 managers
@@ -100,6 +101,18 @@ A family app that replaced a set of Google Sheets and Telegram bots: budget, sho
 a Telegram bot. A **.NET 10 modular monolith** with a **React 19** front end on **Azure**, hosted for $0.
 
 `.NET 10` `ASP.NET Core` `PostgreSQL` `React` `TypeScript` `Azure`
+
+---
+
+## 💼 Experience
+
+| Period | Role | Where |
+|---|---|---|
+| Feb 2025 – now | **.NET Full-Stack Developer** · contract, sole developer | Brevi and Class Kedr |
+| Sep 2024 – Feb 2025 | **Backend Developer** (Python, FastAPI): pilot of the internal admin system that became the start of the .NET system | Brevi |
+| Feb 2024 – Feb 2025 | **Backend Developer**: REST API for product data and a mobile app for the company's clients | DOORiOS |
+| Sep 2022 – Jan 2024 | **IT Integration Specialist**: product data to the website and external services, first version of the website | DOORiOS |
+| Sep 2020 – Aug 2022 | **Distribution Manager**: orders, CRM, accounting system, reports | DOORiOS |
 
 ---
 
