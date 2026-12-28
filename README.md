@@ -61,5 +61,5 @@ and mobile app for managers; the internal system is integrated with 1C. [Backend
 ## Contact
 
 Kharkiv, Ukraine · remote, hybrid or office ·
-[Case studies](https://tsiupin.dev/en/cases) · [LinkedIn](https://www.linkedin.com/in/vitaliy-tsiupin/) ·
+[Case studies](https://tsiupin.dev/en/portfolio/) · [LinkedIn](https://www.linkedin.com/in/vitaliy-tsiupin/) ·
 [Telegram](https://t.me/Vitaliy_DOTNET) · vitaliy@tsiupin.dev
