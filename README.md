@@ -18,17 +18,18 @@ replacing Google Sheets. [Backend](https://github.com/Weretik/BreviERP) · [Fron
 - Commercial offer, invoice and workshop order: **4 hours → 5–10 minutes**; managers freed up **30+ hours a week**
 - **About 20% more orders** with the same team of 2 managers
 - AI lead search: **10 new contacts a day** for managers to call
+- Used daily by 4 people: the owner, 2 managers and the workshop master
 
 **Class Kedr**, door hardware wholesaler: online store, admin panel and mobile app for managers, replacing legacy
 desktop software. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
 
 - Orders processed **about 25% faster**; each manager saves **about an hour a day**
-- Used daily by the owner, 3 top managers and 5–7 managers
+- Used daily by the owner, 3 top managers and about 5 managers
 
 **Other public repositories**
 
 - [fullstack-modular-template](https://github.com/Weretik/fullstack-modular-template): the starter structure I use for new projects
-- [architecture-review-portfolio](https://github.com/Weretik/architecture-review-portfolio): how I review a system's architecture
+- [architecture-review-portfolio](https://github.com/Weretik/architecture-review-portfolio): my architecture review checklist and one real example
 - [claude-code-skills](https://github.com/Weretik/claude-code-skills): the skills I use when working with an AI coding agent
 - [home-app](https://github.com/Weretik/home-app): a family app, my practice project
 
