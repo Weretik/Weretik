@@ -56,7 +56,7 @@ and mobile app for managers; the internal system is integrated with 1C. [Backend
 | Architecture | Clean Architecture, Modular Monolith, DDD, CQRS |
 | AI | OpenAI API, Claude, AI agents |
 | Cloud | Google Cloud, Azure, Cloudflare |
-| Basic level | Angular, Blazor, React Native, Python |
+| Basic level | Angular, React Native, Python |
 
 ## Contact
 
