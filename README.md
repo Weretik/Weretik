@@ -45,9 +45,14 @@ and mobile app for managers; the internal system is integrated with 1C. [Backend
 
 ## Skills
 
-**Backend:** C#, .NET, ASP.NET Core, EF Core, PostgreSQL, REST API · **Frontend:** React, Next.js, TypeScript, MUI ·
-**Architecture:** Clean Architecture, Modular Monolith, DDD, CQRS · **AI:** OpenAI API, Claude, AI agents ·
-**Cloud:** Google Cloud, Azure, Cloudflare · **Basic level:** Angular, Blazor, React Native, Python
+| Area | Skills |
+|---|---|
+| Backend | C#, .NET, ASP.NET Core, EF Core, PostgreSQL, REST API |
+| Frontend | React, Next.js, TypeScript, MUI |
+| Architecture | Clean Architecture, Modular Monolith, DDD, CQRS |
+| AI | OpenAI API, Claude, AI agents |
+| Cloud | Google Cloud, Azure, Cloudflare |
+| Basic level | Angular, Blazor, React Native, Python |
 
 ## Contact
 
