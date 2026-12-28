@@ -19,12 +19,16 @@ tools in daily work.
 - **About 20% more orders** with the same team of 2 managers
 - AI lead search: **10 new contacts a day** for managers to call
 - Used daily by 4 people: the owner, 2 managers and the workshop master
+- About 10 commercial offers a day, which turn into 10–15 orders a week
+- New catalog, not yet on the main domain: Google PageSpeed 100 desktop, 98 mobile (old site: 81 desktop, 83 mobile)
 
 **Class Kedr**, door hardware and locks, sold to shops and retail customers across Ukraine: online store, admin panel
 and mobile app for managers; the internal system is integrated with 1C. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
 
 - Orders processed **about 25% faster**; each manager saves **about an hour a day**
 - Used daily by the owner, 3 top managers and about 5 managers
+- About 100 orders a week
+- Site: Google PageSpeed 100 on phone and desktop, loads in under 2 seconds
 
 **Other public repositories**
 
