@@ -1,4 +1,4 @@
-# .NET Full-Stack Developer · AI Integration
+# .NET Full-Stack Developer
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
@@ -7,21 +7,21 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 
 About 3 years in software development, almost 2 of them on .NET. I work in a team with owners, managers and related
-specialists on business systems that two companies use every day: from requirements to launch and support. I bring AI
-into daily work.
+specialists on business systems that two companies use every day: from requirements to launch and support. I use AI
+tools in daily work.
 
 ## Projects
 
-**Brevi**, workwear manufacturer: business system (CRM, production, warehouse, purchasing, accounting) and website,
-replacing Google Sheets. [Backend](https://github.com/Weretik/BreviERP) · [Frontend](https://github.com/Weretik/brevi-web)
+**Brevi**, workwear manufacturer that sells to businesses and retail customers across Ukraine: business system
+(CRM, production, warehouse, accounting) and website, replacing Google Sheets. [Backend](https://github.com/Weretik/BreviERP) · [Frontend](https://github.com/Weretik/brevi-web)
 
 - Commercial offer, invoice and workshop order: **4 hours → 5–10 minutes**; managers freed up **30+ hours a week**
 - **About 20% more orders** with the same team of 2 managers
 - AI lead search: **10 new contacts a day** for managers to call
 - Used daily by 4 people: the owner, 2 managers and the workshop master
 
-**Class Kedr**, door hardware wholesaler: online store, admin panel and mobile app for managers, replacing legacy
-desktop software. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
+**Class Kedr**, door hardware and locks, sold to shops and retail customers across Ukraine: online store, admin panel
+and mobile app for managers; the internal system is integrated with 1C. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
 
 - Orders processed **about 25% faster**; each manager saves **about an hour a day**
 - Used daily by the owner, 3 top managers and about 5 managers
