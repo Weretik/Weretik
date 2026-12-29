@@ -51,12 +51,12 @@ and mobile app for managers; used daily by the owner, 3 top managers and about 5
 
 | Area | Skills |
 |---|---|
-| Backend | C#, .NET, ASP.NET Core, EF Core, PostgreSQL, REST API |
-| Frontend | React, Next.js, TypeScript |
+| Backend | C#, .NET, ASP.NET Core, EF Core, PostgreSQL, REST API, authentication and roles (ASP.NET Core Identity, cookie and bearer token) |
+| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, TanStack Query, Redux Toolkit |
 | Architecture | Clean Architecture, DDD, CQRS, Modular Monolith |
-| Testing and deploy | Docker, CI/CD (GitHub Actions), unit, integration and architecture tests |
-| Cloud | Google Cloud |
-| AI tools | Claude |
+| Testing and deploy | unit, integration and architecture tests, Vitest, Playwright, Jest, Docker, CI/CD (GitHub Actions), Git |
+| Cloud | Google Cloud, Azure |
+| AI tools | Claude Code |
 
 ## Contact
 
