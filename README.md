@@ -16,7 +16,7 @@ tools in daily work.
 (CRM, production, warehouse, accounting) and website, replacing Google Sheets. [Backend](https://github.com/Weretik/BreviERP) · [Frontend](https://github.com/Weretik/brevi-web)
 
 - System from request to shipment: offers, deals, a workshop with 9 stages, 6 roles; **4 people** use it every day
-- Commercial offer, invoice and workshop order: **4 hours → 5–10 minutes**; managers freed up **30+ hours a week**
+- Commercial offer, invoice and workshop order: **4 hours → 5–10 minutes** (price calculated automatically, PDF and workshop order generated from the offer); managers freed up **30+ hours a week**
 - **About 20% more orders** with the same team of 2 managers; about 10 commercial offers a day, 10–15 orders a week
 - Monthly sales report in **15 minutes** instead of over a month of manual work
 - AI agent in the admin panel via CLI: same rights as a person, action log
@@ -28,7 +28,7 @@ and mobile app for managers; used daily by the owner, 3 top managers and about 5
 - Orders processed **about 25% faster**; each manager saves **about an hour a day**
 - The internal system is integrated with 1C
 - React Native app for orders at the client's site
-- Site: Google PageSpeed 100, loads in **under 2 seconds**
+- Site: Google PageSpeed 100, loads in **under 2 seconds**: Next.js prerendered and cached pages, optimized images
 
 **Other public repositories**
 
