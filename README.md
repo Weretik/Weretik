@@ -53,6 +53,7 @@ and mobile app for managers; used daily by the owner, 3 top managers and about 5
 |---|---|
 | Backend | C#, .NET, ASP.NET Core, EF Core, PostgreSQL, REST API |
 | Frontend | React, Next.js, TypeScript |
+| Architecture | Clean Architecture, DDD, CQRS, Modular Monolith |
 | Delivery and cloud | Docker, CI/CD, Google Cloud |
 | AI tools | Claude |
 
