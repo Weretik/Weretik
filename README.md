@@ -55,7 +55,7 @@ and mobile app for managers; used daily by the owner, 3 top managers and 5 manag
 | Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, TanStack Query, Redux Toolkit, React Native |
 | Database | PostgreSQL, SQL |
 | Architecture | Clean Architecture, DDD, CQRS, Modular Monolith, SOLID, Dependency Injection |
-| Testing | unit, integration and architecture tests, Vitest, Playwright, Jest |
+| Testing | xUnit, NUnit, Vitest, Jest, Playwright; unit, integration and architecture tests |
 | Cloud and delivery | Docker, CI/CD (GitHub Actions), Git, GitHub, Google Cloud, Azure |
 | AI tools | Claude Code, Codex |
 
