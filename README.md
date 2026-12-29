@@ -6,7 +6,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
 
-About 3 years in software development, 2 of them on .NET. I work in a team with owners, managers and related
+3 years in software development, 2 of them on .NET. I work in a team with owners, managers and related
 specialists on business systems that two companies use every day: from requirements to launch and support. I use AI
 tools in daily work.
 
@@ -17,15 +17,15 @@ tools in daily work.
 
 - System from request to shipment: offers, deals, a workshop with 9 stages, 6 roles; **4 people** use it every day
 - Commercial offer, invoice and workshop order: **4 hours → 5–10 minutes** (price calculated automatically, PDF and workshop order generated from the offer); managers freed up **30+ hours a week**
-- **About 20% more orders** with the same team of 2 managers; about 10 commercial offers a day, 10–15 orders a week
+- **20% more orders** with the same team of 2 managers; 10 commercial offers a day, 10–15 orders a week
 - Monthly sales report in **15 minutes** instead of over a month of manual work
 - AI agent in the admin panel via CLI: same rights as a person, action log
 
 **Class Kedr**, door hardware and locks, sold to shops and retail customers across Ukraine: online store, admin panel
-and mobile app for managers; used daily by the owner, 3 top managers and about 5 managers. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
+and mobile app for managers; used daily by the owner, 3 top managers and 5 managers. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
 
-- **About 100 orders** a week
-- Orders processed **about 25% faster**; each manager saves **about an hour a day**
+- **100 orders** a week
+- Orders processed **25% faster**; each manager saves **an hour a day**
 - The internal system is integrated with 1C
 - React Native app for orders at the client's site
 - Site: Google PageSpeed 100, loads in **under 2 seconds**: Next.js prerendered and cached pages, optimized images
