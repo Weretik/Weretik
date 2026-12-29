@@ -15,20 +15,20 @@ tools in daily work.
 **Brevi**, workwear manufacturer that sells to businesses and retail customers across Ukraine: business system
 (CRM, production, warehouse, accounting) and website, replacing Google Sheets. [Backend](https://github.com/Weretik/BreviERP) · [Frontend](https://github.com/Weretik/brevi-web)
 
+- System from request to shipment: offers, deals, a workshop with 9 stages, 6 roles; **4 people** use it every day
 - Commercial offer, invoice and workshop order: **4 hours → 5–10 minutes**; managers freed up **30+ hours a week**
-- **About 20% more orders** with the same team of 2 managers
-- AI lead search: **10 new contacts a day** for managers to call
-- Used daily by 4 people: the owner, 2 managers and the workshop master
-- About 10 commercial offers a day, which turn into 10–15 orders a week
-- New catalog, not yet on the main domain: Google PageSpeed 100 desktop, 98 mobile
+- **About 20% more orders** with the same team of 2 managers; about 10 commercial offers a day, 10–15 orders a week
+- Monthly sales report in **15 minutes** instead of over a month of manual work
+- AI agent in the admin panel via CLI: same rights as a person, action log
 
 **Class Kedr**, door hardware and locks, sold to shops and retail customers across Ukraine: online store, admin panel
-and mobile app for managers; the internal system is integrated with 1C. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
+and mobile app for managers; used daily by the owner, 3 top managers and about 5 managers. [Backend](https://github.com/Weretik/KedrStore) · [Frontend](https://github.com/Weretik/kedr-web)
 
+- **About 100 orders** a week
 - Orders processed **about 25% faster**; each manager saves **about an hour a day**
-- Used daily by the owner, 3 top managers and about 5 managers
-- About 100 orders a week
-- Site: Google PageSpeed 100 on phone and desktop, loads in under 2 seconds
+- The internal system is integrated with 1C
+- React Native app for orders at the client's site
+- Site: Google PageSpeed 100, loads in **under 2 seconds**
 
 **Other public repositories**
 
@@ -52,12 +52,9 @@ and mobile app for managers; the internal system is integrated with 1C. [Backend
 | Area | Skills |
 |---|---|
 | Backend | C#, .NET, ASP.NET Core, EF Core, PostgreSQL, REST API |
-| Frontend | React, Next.js, TypeScript, MUI |
-| Architecture | Clean Architecture, Modular Monolith, DDD, CQRS |
-| AI | OpenAI API, Claude, AI agents |
-| Cloud | Google Cloud, Azure, Cloudflare |
-| Tests and delivery | Docker, GitHub Actions (CI/CD), unit, integration and architecture tests |
-| Basic level | Angular, React Native, Python |
+| Frontend | React, Next.js, TypeScript |
+| Delivery and cloud | Docker, CI/CD, Google Cloud |
+| AI tools | Claude |
 
 ## Contact
 
